@@ -1,0 +1,3 @@
+Atualmente, existem cerca de 30 milhões de animais nas ruas do Brasil, seja que foram abandonados ou nascidos nessas condições. Nas ruas, os animais estão sujeitos à fome, frio, doenças, atropelamentos e vários outros fatores que põe suas vidas em risco. Pensando nisso, nasceu a Pet Harbour.
+
+Nossa missão é ajudar esses animais a encontrarem um lar. Somos intermediadores, conectando pessoas que querem adotar com pessoas que resgataram animais da rua. 
