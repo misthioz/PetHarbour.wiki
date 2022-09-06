@@ -25,7 +25,8 @@
 ***
 
 ## Resgatador registra um animal
-![registrar um animal](https://user-images.githubusercontent.com/60948786/188737604-3ea9d1e4-b47c-4b91-801f-1238b0df2b19.png)
+![image](https://user-images.githubusercontent.com/60948786/188737925-0a4f443b-d07f-4def-96ac-31958e003bbe.png)
+
 
 
 ***
