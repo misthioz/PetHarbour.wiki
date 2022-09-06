@@ -2,3 +2,4 @@
 
 * **[Proposta da Empresa](https://github.com/misthioz/PetHarbour/wiki/Proposta-da-Empresa)**
 * **[Equipe](https://github.com/misthioz/PetHarbour/wiki/Equipe)**
+* **[Modelo de Negócio](https://github.com/misthioz/PetHarbour/wiki/Modelo-de-Neg%C3%B3cio)**
