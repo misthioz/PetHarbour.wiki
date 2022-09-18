@@ -2,7 +2,7 @@
 
 ***
 
-* Resgatador
+* **Resgatador**
 
 Dá início ao processo registrando um animal resgatado da rua na plataforma do PetHarbour. Após o animal ser escolhido por um potencial adotante, deve aprovar ou não a adoção. Caso o resgatador aprove a adoção, deve aceitar ou não a data escolhida pelo adotante para entregar o animal. No final, deve confirmar a adoção do animal.
 
