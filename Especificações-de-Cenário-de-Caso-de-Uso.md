@@ -1,1 +1,1 @@
-Escolher um animal
+## Especificação de Cenário de Caso de Uso
