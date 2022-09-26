@@ -3,8 +3,11 @@
 ***
 
 **Atores Envolvidos:** Adotante, PetHarbour
+
 **Descrição:** Busca e escolha de um animal para adoção
+
 **Pré-Condição:** Animal disponível
+
 **Pós-Condição:** Solicitação de adoção enviada para aprovação
 
 ***
